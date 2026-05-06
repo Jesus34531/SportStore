@@ -1,0 +1,184 @@
+.footer {
+  background: var(--black-deep);
+  border-top: 1px solid var(--red-deeper);
+  position: relative;
+  overflow: hidden;
+  margin-top: auto;
+}
+
+.footer-glow {
+  position: absolute;
+  top: 0; left: 50%; transform: translateX(-50%);
+  width: 600px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--red-bright), transparent);
+  box-shadow: 0 0 40px 4px var(--red-glow-strong);
+}
+
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 60px 24px 40px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 48px;
+}
+
+/* Brand col */
+.footer-brand { display: flex; flex-direction: column; gap: 16px; }
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo-icon {
+  font-size: 1.6rem;
+  color: var(--red-bright);
+  filter: drop-shadow(0 0 6px var(--red-bright));
+}
+
+.footer-logo-text {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.1em;
+  color: var(--white-text);
+  line-height: 1;
+}
+
+.footer-logo-text span { color: var(--red-bright); }
+
+.footer-tagline {
+  color: var(--gray-text);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--red-deeper);
+  border-radius: 4px;
+  color: var(--gray-text);
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+  text-decoration: none;
+}
+
+.social-link:hover {
+  color: var(--white-text);
+  border-color: var(--red-mid);
+  background: var(--red-ghost);
+}
+
+/* Cols */
+.footer-col { display: flex; flex-direction: column; gap: 16px; }
+
+.footer-col-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.12em;
+  color: var(--red-bright);
+  text-transform: uppercase;
+}
+
+.footer-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-list a {
+  color: var(--gray-text);
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  transition: color 0.2s, padding-left 0.2s;
+  display: inline-block;
+}
+
+.footer-list a:hover {
+  color: var(--white-text);
+  padding-left: 6px;
+}
+
+/* Contact col */
+.footer-contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--gray-text);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.footer-contact-list svg {
+  color: var(--red-mid);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, var(--red-vivid), var(--red-dark));
+  color: var(--white-text);
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 2px;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  margin-top: 6px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.whatsapp-btn:hover {
+  box-shadow: 0 4px 20px var(--red-glow-strong);
+  transform: translateY(-2px);
+}
+
+/* Bottom bar */
+.footer-bottom {
+  border-top: 1px solid var(--black-border);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--gray-text);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .footer-inner { grid-template-columns: 1fr 1fr; gap: 36px; }
+  .footer-brand { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; }
+}
+
+@media (max-width: 640px) {
+  .footer-inner { grid-template-columns: 1fr; gap: 28px; padding: 40px 16px 28px; }
+  .footer-brand { flex-direction: column; }
+  .footer-bottom { flex-direction: column; gap: 6px; text-align: center; }
+}
